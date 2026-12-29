@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch (_) {}
+  </script>
+  <title>Vivek Sharma | Lead Data Engineer &amp; Cloud Data Technical Lead</title>
+  <meta name="description" content="I'm Vivek Sharma, a Lead Data Engineer and Technical Lead in Melbourne with 18+ years designing, building, and leading governed cloud data platforms on GCP, Azure, AWS, and Snowflake.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#about" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Vivek Sharma</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#leadership">How I Lead</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#impact">Key Work</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-icon theme-toggle" id="theme-toggle">
+          <span class="opt-dark">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <span class="btn-label">Dark</span>
+            <span class="visually-hidden">Switch to dark theme</span>
+          </span>
+          <span class="opt-light">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            <span class="btn-label">Light</span>
+            <span class="visually-hidden">Switch to light theme</span>
+          </span>
+        </button>
+
+        <button type="button" class="btn btn-icon" id="print-btn" aria-label="Print resume">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span class="btn-label">Print</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Sections">
+    <ul>
+      <li><a class="nav-link" href="#about">About</a></li>
+      <li><a class="nav-link" href="#leadership">How I Lead</a></li>
+      <li><a class="nav-link" href="#experience">Experience</a></li>
+      <li><a class="nav-link" href="#impact">Key Work</a></li>
+      <li><a class="nav-link" href="#skills">Skills</a></li>
+      <li><a class="nav-link" href="#certifications">Certs</a></li>
+      <li><a class="nav-link" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Hero / About -->
+    <section id="about" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="availability">
+              <span class="availability-dot" aria-hidden="true"></span>
+              Based in Melbourne, Australia
+            </div>
+            <h1 id="main-heading" class="hero-title" tabindex="-1">Hi, I&apos;m Vivek Sharma</h1>
+            <p class="hero-subtitle">Lead Data Engineer &amp; Technical Lead</p>
+            <p class="hero-lead">
+              I bring over <strong>18 years</strong> of experience designing, building, and leading enterprise data platforms across banking, consulting, and financial services. I help teams establish clear engineering standards, mentor engineers, and deliver scalable, governed cloud data solutions on <strong>GCP, Azure, AWS, and Snowflake</strong>—from initial design right through to production.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#experience" class="btn btn-primary">Explore My Experience</a>
+              <a href="#skills" class="btn">View My Modern Stack</a>
+              <a href="#contact" class="btn">Get in Touch</a>
+            </div>
+          </div>
+
+          <aside class="hero-facts" aria-label="Quick career snapshot">
+            <div class="fact-grid">
+              <div class="fact-item">
+                <div class="fact-num">18+</div>
+                <div class="fact-label">Years in Data Engineering</div>
+              </div>
+              <div class="fact-item">
+                <div class="fact-num">4 Clouds</div>
+                <div class="fact-label">GCP, Azure, AWS &amp; Snowflake</div>
+              </div>
+              <div class="fact-item">
+                <div class="fact-num">DV2.0</div>
+                <div class="fact-label">Certified Enterprise Modeller</div>
+              </div>
+              <div class="fact-item">
+                <div class="fact-num">Lead</div>
+                <div class="fact-label">Teams, Standards &amp; Delivery</div>
+              </div>
+            </div>
+            <div class="fact-meta">
+              <div><strong>Current Role:</strong> Lead Data Modeler / Technical Lead at Bendigo &amp; Adelaide Bank</div>
+              <div><strong>Focus:</strong> Lead Data Engineering, Cloud Platforms, dbt, Data Vault 2.0 &amp; Governance</div>
+              <div><strong>Email:</strong> <a href="mailto:viveksh212@gmail.com">viveksh212@gmail.com</a></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I Lead -->
+    <section id="leadership" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow">What I Bring as a Lead</span>
+            <h2 class="section-title">How I Lead Data Engineering Teams</h2>
+            <p class="section-desc">
+              I combine hands-on cloud engineering with structured technical leadership—helping organizations move quickly without sacrificing data quality, security, or long-term maintainability.
+            </p>
+          </div>
+        </div>
+        <div class="pillars-grid" id="pillars-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow">Career Journey</span>
+            <h2 class="section-title">My Experience</h2>
+            <p class="section-desc">
+              My recent roles reflect a focused track record leading cloud data engineering, modelling standards, and governed platform delivery across banking, consulting, and government.
+            </p>
+          </div>
+          <span style="font-family:var(--font-mono);font-size:0.78rem;color:var(--text-muted);" id="role-count">4 recent roles</span>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Filter my experience by focus area">
+          <button type="button" class="chip" data-role-filter="all" aria-pressed="true">All Focus Areas</button>
+          <button type="button" class="chip" data-role-filter="leadership" aria-pressed="false">Technical Leadership</button>
+          <button type="button" class="chip" data-role-filter="cloud" aria-pressed="false">Cloud Engineering</button>
+          <button type="button" class="chip" data-role-filter="modeling" aria-pressed="false">Data Modelling</button>
+          <button type="button" class="chip" data-role-filter="governance" aria-pressed="false">Governance &amp; Compliance</button>
+        </div>
+
+        <div class="experience-list" id="experience-list"></div>
+
+        <div class="earlier-box" id="earlier-box">
+          <h3 class="earlier-title">Earlier Career Foundation (2006 – 2013)</h3>
+          <p class="earlier-text">
+            Prior to my cloud and banking leadership roles in Melbourne, I spent over seven years building core enterprise data warehousing, performance tuning, analytics, and team-leading fundamentals.
+          </p>
+          <div class="earlier-roles" id="earlier-roles"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Initiatives / Selected Impact -->
+    <section id="impact" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow">Selected Work</span>
+            <h2 class="section-title">High-Impact Platforms I&apos;ve Delivered</h2>
+            <p class="section-desc">
+              Examples of the end-to-end engineering initiatives I have led across banking, government, insurance, and retail.
+            </p>
+          </div>
+        </div>
+        <div class="impact-grid" id="impact-grid"></div>
+      </div>
+    </section>
+
+    <!-- Modern Skills -->
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow">Modern Technology Stack</span>
+            <h2 class="section-title">Technologies &amp; Skills I Work With Today</h2>
+            <p class="section-desc">
+              A curated view of the modern cloud platforms, engineering tools, languages, and leadership capabilities I actively bring to a Lead Data Engineer role. Select any skill to see how I use it.
+            </p>
+          </div>
+          <span style="font-family:var(--font-mono);font-size:0.78rem;color:var(--text-muted);" id="skill-count">32 skills</span>
+        </div>
+
+        <div class="skills-toolbar">
+          <div class="filter-row" style="margin-block-end:0;" role="group" aria-label="Filter skills by category" id="skill-cat-bar"></div>
+          <div class="search-wrap">
+            <label for="skill-search" class="visually-hidden">Search my skills</label>
+            <input type="search" id="skill-search" placeholder="Search skills (e.g. dbt, BigQuery, PySpark)...">
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow">Credentials</span>
+            <h2 class="section-title">My Certifications</h2>
+            <p class="section-desc">
+              Industry credentials validating my enterprise modelling, modern cloud warehousing, and database fundamentals.
+            </p>
+          </div>
+        </div>
+        <div class="certs-grid" id="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow">Get in Touch</span>
+            <h2 class="section-title">Let&apos;s Talk About Your Team</h2>
+            <p class="section-desc">
+              I&apos;m based in Melbourne and open to conversations about Lead Data Engineer, Technical Lead, and Cloud Data Platform opportunities. Referrals are available on request.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">Email</div>
+                <a href="mailto:viveksh212@gmail.com" class="contact-val">viveksh212@gmail.com</a>
+              </div>
+              <button type="button" class="btn btn-sm" data-copy="viveksh212@gmail.com" data-copy-label="Email">Copy</button>
+            </div>
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">Phone</div>
+                <a href="tel:0469671471" class="contact-val">0469671471</a>
+              </div>
+              <button type="button" class="btn btn-sm" data-copy="0469671471" data-copy-label="Phone number">Copy</button>
+            </div>
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">Location</div>
+                <div class="contact-val">Melbourne, VIC, Australia</div>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">Referrals</div>
+                <div class="contact-val">Available on request</div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="field">
+              <label for="msg-name">Your Name</label>
+              <input type="text" id="msg-name" name="name" required autocomplete="name" placeholder="e.g. Alex Taylor">
+            </div>
+            <div class="field">
+              <label for="msg-subject">Subject</label>
+              <input type="text" id="msg-subject" name="subject" required placeholder="e.g. Lead Data Engineer role">
+            </div>
+            <div class="field">
+              <label for="msg-body">Message</label>
+              <textarea id="msg-body" name="body" required placeholder="Tell me a bit about your team, platform, or the role..."></textarea>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;">
+              <button type="submit" class="btn btn-primary">Send Email Draft</button>
+              <span style="font-size:0.82rem;color:var(--text-muted);" id="form-feedback">Opens your default email client</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>Vivek Sharma</strong> · Lead Data Engineer &amp; Technical Lead · Melbourne, Australia</span>
+      <span>Built directly from my resume, focused on modern cloud data engineering.</span>
+    </div>
+  </footer>
+
+  <!-- Shared Native <dialog> for Skill Details -->
+  <dialog id="skill-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-head">
+      <div>
+        <div class="dialog-label" id="dialog-cat" style="margin-block-end:4px;">Skill</div>
+        <h1 class="dialog-title" id="dialog-title">Details</h1>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn btn-icon" aria-label="Close dialog" autofocus>✕</button>
+      </form>
+    </div>
+    <div class="dialog-body" id="dialog-body"></div>
+  </dialog>
+
+  <div id="live-status" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  <div id="toast" class="toast" hidden aria-hidden="true"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
