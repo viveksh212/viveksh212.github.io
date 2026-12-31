@@ -43,6 +43,22 @@ export const ROLES = [
     techs: ["Data Vault 2.0", "GCP BigQuery", "dataform", "SQL", "Metadata Management", "Data Lineage", "Technical Leadership"],
   },
   {
+    id: "intelia-senior-consultant",
+    title: "Senior Consultant",
+    org: "Intelia",
+    period: "01/2026 – Present",
+    location: "Melbourne",
+    isCurrent: true,
+    domains: ["cloud", "modeling", "leadership"],
+    summary:
+      "I work as a senior data consultant building data pipelines and an information mart for an enterprise data model that shares registry data with multiple consumers.",
+    highlights: [
+      "I build Data Vault models and ETL pipelines with VaultSpeed, using BigQuery for data processing and storage.",
+      "I enable downstream business teams to create their own self-service data pipelines using Dataform.",
+    ],
+    techs: ["VaultSpeed", "GCP BigQuery", "Dataform", "Data Vault 2.0", "SQL", "Data Modelling", "Self-Service Analytics"],
+  },
+  {
     id: "bendigo-lead",
     title: "Lead Data Modeler / Technical Lead – Contract",
     org: "Bendigo & Adelaide Bank",
@@ -51,11 +67,11 @@ export const ROLES = [
     isCurrent: false,
     domains: ["leadership", "cloud", "modeling"],
     summary:
-      "I lead both the data modelling team and the data engineering team delivering the bank's modern enterprise data platform on GCP BigQuery.",
+      "I led both the data modelling team and the data engineering team delivering the bank's modern enterprise data platform on GCP BigQuery.",
     highlights: [
-      "I lead the data modelling team designing and developing the bank's enterprise data model using Data Vault 2.0 principles.",
+      "I led the data modelling team designing and developing the bank's enterprise data model using Data Vault 2.0 principles.",
       "I established modelling guidelines and standards, streamlining our design and review process for consistency, efficiency, and accountability.",
-      "I lead the engineering team ingesting multiple source systems into our enterprise data platform on GCP BigQuery using dbt to build reusable patterns and pipelines.",
+      "I led the engineering team ingesting multiple source systems into our enterprise data platform on GCP BigQuery using dbt to build reusable patterns and pipelines.",
     ],
     techs: ["Data Vault 2.0", "GCP BigQuery", "dbt (Data Build Tool)", "SQL", "Metadata Management", "Data Lineage", "Technical Leadership"],
   },
@@ -137,7 +153,7 @@ export const SELECTED_IMPACT = [
     domain: "Banking · GCP & dbt",
     title: "Enterprise Data Vault 2.0 & Ingestion Standards",
     description:
-      "At Bendigo & Adelaide Bank, I lead both modelling and engineering teams to standardize Data Vault 2.0 enterprise modelling and ingest multiple source systems into GCP BigQuery using reusable dbt patterns.",
+      "At Bendigo & Adelaide Bank, I led modelling and engineering teams to standardize Data Vault 2.0 enterprise modelling and ingest multiple source systems into GCP BigQuery using reusable dbt patterns.",
     tags: ["GCP BigQuery", "dbt", "Data Vault 2.0"],
   },
   {
@@ -181,9 +197,9 @@ export const SKILLS = [
     catLabel: "Cloud Platform",
     short: "Serverless enterprise data warehouse with partitioning, clustering, and MPP SQL.",
     detail:
-      "I use GCP BigQuery as the target enterprise data warehouse at Bendigo & Adelaide Bank—leveraging serverless compute, partitioning/clustering, and dbt-driven modular transformations for cost-efficient scale.",
+      "I use GCP BigQuery for processing and storage in my current registry data engagement, and previously used it as the enterprise warehouse at Bendigo & Adelaide Bank.",
     focus: ["Serverless MPP SQL", "Partitioning & Clustering", "Cost & Slot Governance"],
-    usedIn: ["Bendigo & Adelaide Bank (2024–Present)"],
+    usedIn: ["Intelia (2026–Present)", "Bendigo & Adelaide Bank (2024–2025)"],
   },
   {
     name: "Snowflake",
@@ -233,9 +249,29 @@ export const SKILLS = [
     catLabel: "Data Engineering",
     short: "Modular SQL transformations, reusable macros, automated testing, and lineage.",
     detail:
-      "I lead engineering teams using dbt on GCP BigQuery to standardize transformation patterns, automate data quality tests, version-control SQL, and generate live lineage documentation.",
+      "I led engineering teams using dbt on GCP BigQuery to standardize transformation patterns, automate data quality tests, version-control SQL, and generate live lineage documentation.",
     focus: ["Reusable Jinja Patterns", "Incremental Models", "Automated Tests & Docs"],
-    usedIn: ["Bendigo & Adelaide Bank (2024–Present)"],
+    usedIn: ["Bendigo & Adelaide Bank (2024–2025)"],
+  },
+  {
+    name: "Dataform",
+    cat: "eng",
+    catLabel: "Data Engineering",
+    short: "SQL-based data transformation workflows and self-service pipeline development.",
+    detail:
+      "I use Dataform to help downstream business teams build and manage their own self-service data pipelines in BigQuery.",
+    focus: ["SQL Transformations", "Self-Service Pipelines", "BigQuery Workflows"],
+    usedIn: ["Intelia (2026–Present)"],
+  },
+  {
+    name: "VaultSpeed",
+    cat: "modeling",
+    catLabel: "Data Modelling",
+    short: "Data Vault modelling and ETL automation for enterprise data platforms.",
+    detail:
+      "I use VaultSpeed for Data Vault modelling and ETL as part of an enterprise data model and information mart that shares registry data with multiple consumers.",
+    focus: ["Data Vault Modelling", "ETL Automation", "Enterprise Data Models"],
+    usedIn: ["Intelia (2026–Present)"],
   },
   {
     name: "Apache PySpark",
@@ -305,9 +341,9 @@ export const SKILLS = [
     catLabel: "Data Modelling",
     short: "Agile, auditable enterprise data modelling with Hubs, Links, and Satellites.",
     detail:
-      "I am Data Vault 2.0 certified and currently lead the enterprise modelling team at Bendigo & Adelaide Bank—setting standards for hash keys, insert-only history, parallel loading, and auditability.",
+      "I am Data Vault 2.0 certified and previously led the enterprise modelling team at Bendigo & Adelaide Bank—setting standards for hash keys, insert-only history, parallel loading, and auditability.",
     focus: ["Hubs, Links & Satellites", "Modelling Standards", "Audit-Ready History"],
-    usedIn: ["Bendigo & Adelaide Bank (2024–Present)", "DV2.0 Certified"],
+    usedIn: ["Bendigo & Adelaide Bank (2024–2025)", "DV2.0 Certified"],
   },
   {
     name: "Metadata Management",
@@ -317,7 +353,7 @@ export const SKILLS = [
     detail:
       "I build metadata discipline into platforms so business definitions, technical schemas, and stewardship responsibilities remain transparent and maintainable.",
     focus: ["Data Dictionaries", "Schema Governance", "Clear Ownership"],
-    usedIn: ["Bendigo & Adelaide Bank (2024–Present)", "Core Competency"],
+    usedIn: ["Bendigo & Adelaide Bank (2024–2025)", "Core Competency"],
   },
   {
     name: "Data Lineage",
@@ -327,7 +363,7 @@ export const SKILLS = [
     detail:
       "I enforce clear lineage across ingestion and dbt models so teams can assess change impact safely and satisfy strict banking and audit reviews.",
     focus: ["Impact Analysis", "Automated DAG Lineage", "Regulatory Traceability"],
-    usedIn: ["Bendigo & Adelaide Bank (2024–Present)", "KPMG (2022–2024)"],
+    usedIn: ["Bendigo & Adelaide Bank (2024–2025)", "KPMG (2022–2024)"],
   },
   {
     name: "Data Quality",
@@ -483,7 +519,7 @@ export const SKILLS = [
     detail:
       "I balance hands-on technical guidance with team enablement—setting clear standards, mentoring engineers, running monthly dev chapters, and driving accountability.",
     focus: ["Team Mentoring", "Standards & Best Practices", "Cross-Squad Chapters"],
-    usedIn: ["Bendigo & Adelaide Bank (2024–Present)", "KPMG (2022–2024)"],
+    usedIn: ["Bendigo & Adelaide Bank (2024–2025)", "KPMG (2022–2024)"],
   },
   {
     name: "Agile Delivery",
