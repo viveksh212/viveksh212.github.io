@@ -27,21 +27,6 @@ export const LEADERSHIP_PILLARS = [
 ];
 
 export const ROLES = [
-   {
-    id: "intelia-lead",
-    title: "Senior Data Consultant",
-    org: "intelia",
-    period: "01/2026 – Present",
-    location: "Melbourne",
-    isCurrent: true,
-    domains: ["leadership", "cloud", "modeling"],
-    summary:
-      "Working as a lead consultant at Insignia Pty Ltd",
-    highlights: [
-      "I lead the data modelling team designing and developing the bank's enterprise data model using Data Vault 2.0 principles."
-    ],
-    techs: ["Data Vault 2.0", "GCP BigQuery", "dataform", "SQL", "Metadata Management", "Data Lineage", "Technical Leadership"],
-  },
   {
     id: "intelia-senior-consultant",
     title: "Senior Consultant",
